@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-15T23:13:06.749Z",
+  "updatedAt": "2026-12-16T11:47:05.585Z",
   "total": 3000,
   "counts": {
-    "discover": 309,
-    "dailymotion": 1344,
-    "archive": 1346,
+    "discover": 296,
+    "dailymotion": 1336,
+    "archive": 1367,
     "wikimedia": 1
   },
   "sources": {
@@ -24,21 +24,21 @@
       "status": "ok",
       "count": 120,
       "errors": [],
-      "ranAt": "2026-12-15T23:13:06.580Z"
+      "ranAt": "2026-12-16T11:47:05.515Z"
     },
     "web": {
       "label": "網頁",
       "status": "ok",
       "count": 0,
       "errors": [],
-      "ranAt": "2026-12-15T23:13:06.581Z"
+      "ranAt": "2026-12-16T11:47:05.516Z"
     },
     "discover": {
       "label": "全網搜尋",
       "status": "ok",
       "count": 120,
       "errors": [],
-      "ranAt": "2026-12-15T23:12:56.659Z"
+      "ranAt": "2026-12-16T11:46:34.729Z"
     },
     "youtube": {
       "label": "YouTube",
@@ -52,14 +52,14 @@
       "status": "ok",
       "count": 120,
       "errors": [],
-      "ranAt": "2026-12-15T23:12:59.502Z"
+      "ranAt": "2026-12-16T11:47:00.490Z"
     },
     "wikimedia": {
       "label": "Wikimedia Commons",
       "status": "ok",
-      "count": 80,
+      "count": 0,
       "errors": [],
-      "ranAt": "2026-12-15T23:13:02.301Z"
+      "ranAt": "2026-12-16T11:47:01.046Z"
     },
     "pexels": {
       "label": "Pexels",
